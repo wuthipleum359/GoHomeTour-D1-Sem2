@@ -1,0 +1,4 @@
+python-fasthtml
+qrcode
+pillow
+pyzbar
